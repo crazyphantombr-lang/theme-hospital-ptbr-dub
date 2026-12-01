@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## [Beta V8](beta-v8/README.md) 2026-11-28 
+## [Beta V8](beta-v8/README.md) 2026-12-01 
 
 - Primeira compilação experimental com duração variável dos blocos de áudio.
 - 142 dublagens incorporadas ao `SOUND-0.DAT`.

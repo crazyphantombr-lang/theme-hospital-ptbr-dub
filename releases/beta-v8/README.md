@@ -1,22 +1,19 @@
-# Theme Hospital PT-BR — Beta V8 Preview 1
+# Theme Hospital PT-BR Beta V8
 
-**Nome de versão sugerido:** Beta V8 — Duração variável  
-**Estado:** pré-lançamento experimental.
+A versão V8 disponibiliza o arquivo `SOUND-0_PTBR_V8.DAT` já compilado, com 142 clips em português brasileiro incorporados.
+**Data de lançamento: 2026-12-01**
+
+Esta compilação usa o `SOUND-0.DAT` original como base e reconstrói os blocos físicos de áudio, atualizando as posições e os comprimentos da tabela interna. Assim, os WAVs substituídos podem ter duração própria, sem precisar caber no tamanho antigo do respectivo bloco.
+
+O teste controlado anterior, com um áudio propositalmente longo colocado no chamado de médico da Clínica Geral, foi reproduzido integralmente no CorsixTH. Isso confirma o princípio de duração variável naquele teste específico; não substitui a validação geral desta Preview 1.
 
 ## Download
 
-[`SOUND-0_PTBR_V8.DAT`](SOUND-0_PTBR_V8.DAT)
 -   **[Baixar SOUND-0_PTBR_V8.DAT](SOUND-0_PTBR_V8.DAT)**
 -   [Abrir o arquivo no
     GitHub](https://github.com/crazyphantombr-lang/theme-hospital-ptbr-dub/blob/main/releases/beta-v8/SOUND-0_PTBR_V8.DAT)
 -   [Download
     direto](https://raw.githubusercontent.com/crazyphantombr-lang/theme-hospital-ptbr-dub/main/releases/beta-v8/SOUND-0_PTBR_V8.DAT)
-
-## O que esta versão testa
-
-Esta compilação usa o `SOUND-0.DAT` original como base e reconstrói os blocos físicos de áudio, atualizando as posições e os comprimentos da tabela interna. Assim, os WAVs substituídos podem ter duração própria, sem precisar caber no tamanho antigo do respectivo bloco.
-
-O teste controlado anterior, com um áudio propositalmente longo colocado no chamado de médico da Clínica Geral, foi reproduzido integralmente no CorsixTH. Isso confirma o princípio de duração variável naquele teste específico; não substitui a validação geral desta Preview 1.
 
 ## Conteúdo
 
@@ -30,35 +27,22 @@ O teste controlado anterior, com um áudio propositalmente longo colocado no cha
 - Tabela com 747 entradas, incluindo a entrada sentinela.
 - WAVs individuais incluídos no repositório em `audio/beta-v8-preview-1/`.
 
-## Formato e reconstrução
+## Instalação
 
-Os WAVs dublados inseridos estão em PCM mono, 22.050 Hz, 8-bit unsigned. A compilação não aplicou aceleração adicional: os arquivos WAV fornecidos no pacote de origem foram inseridos como estavam.
+Consulte o [guia completo de instalação](../../docs/instalacao.md). 
 
-Os blocos de áudio foram alinhados a 16 bytes; os tamanhos e posições da tabela foram atualizados. Os blocos não substituídos foram preservados byte a byte.
+## Amostras de áudio
 
-## Verificações realizadas
+As amostras demonstrativas desta versão ficam em
+[`samples/v8/`](../../samples/v8/). São arquivos MP3 para audição e não devem ser usados no jogo.
 
-- 142 WAVs de substituição encontrados e validados.
-- Formato dos 142 WAVs: PCM mono, 22.050 Hz, 8-bit.
-- Correspondência entre cada WAV e seu bloco interno verificada por comparação dos bytes.
-- 234 blocos não substituídos comparados byte a byte com o backup original.
-- 376 blocos físicos RIFF/WAVE percorridos sem lacunas na região de dados.
-- Tabela e ponteiro final verificados.
-- Clip 274 (`REQD009.WAV`) preservado do arquivo original.
+## Limitações conhecidas
 
-**Não realizado:** teste completo de todos os 142 clips dentro do jogo. A validação estrutural não prova, sozinha, que todos os eventos e chamadas reproduzirão corretamente.
-
-## Manifesto
-
-O arquivo `manifesto-beta-v8-preview-1.csv` registra, por clip, o WAV original, metadado, tradução, status, nome do WAV dublado, duração, formato e informações de evento/gatilho disponíveis na planilha mestre.
-
-## Instalação de teste
-
-1. Feche o CorsixTH.
-2. Faça uma cópia de segurança do `SOUND-0.DAT` original.
-3. Copie este arquivo para a pasta de dados usada pelo CorsixTH.
-4. Renomeie a cópia experimental para `SOUND-0.DAT`.
-5. Inicie o jogo e teste chamadas de salas, anúncios e falas de funcionários.
-6. Se houver falha, feche o jogo e restaure o backup.
-
-
+-   A dublagem é parcial: 142 clips de 376 blocos identificados.
+-   A voz sintetizada é publicada como está nesta beta.
+-   Ainda não há simulação de alto-falante/PA, chiado ou estática. Esses
+    efeitos e o refinamento da interpretação ficam planejados para
+    versões futuras.
+-   O ambiente de referência é Windows 10 + CorsixTH v0.70.1 Windows
+    x64; outras configurações ainda precisam ser verificadas.
+- 	Clips anteriores que sofreram aceleração podem estar defeituosos nesta versão.	

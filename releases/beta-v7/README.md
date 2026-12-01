@@ -1,17 +1,15 @@
-# Theme Hospital PT-BR --- Beta V7
+# Theme Hospital PT-BR Beta V7
 
-A versão V7 disponibiliza o arquivo `SOUND-0_PTBR_V7.DAT` já compilado,
-com 45 clips em português brasileiro incorporados.
+A versão V7 disponibiliza o arquivo `SOUND-0_PTBR_V7.DAT` já compilado, com 45 clips em português brasileiro incorporados.
+**Data de lançamento: 2026-11-20**
 
 ## Download
 
 -   **[Baixar SOUND-0_PTBR_V7.DAT](SOUND-0_PTBR_V7.DAT)**
 -   [Abrir o arquivo no
-    GitHub](https://github.com/crazyphantombr-lang/theme-hospital-ptbr-dub/blob/main/releases/v7/SOUND-0_PTBR_V7.DAT)
+    GitHub](https://github.com/crazyphantombr-lang/theme-hospital-ptbr-dub/blob/main/releases/beta-v7/SOUND-0_PTBR_V7.DAT)
 -   [Download
-    direto](https://raw.githubusercontent.com/crazyphantombr-lang/theme-hospital-ptbr-dub/main/releases/v7/SOUND-0_PTBR_V7.DAT)
-
-O arquivo DAT já contém as substituições de áudio da V7.
+    direto](https://raw.githubusercontent.com/crazyphantombr-lang/theme-hospital-ptbr-dub/main/releases/beta-v7/SOUND-0_PTBR_V7.DAT)
 
 ## Conteúdo
 
@@ -25,14 +23,12 @@ O arquivo DAT já contém as substituições de áudio da V7.
 
 ## Instalação
 
-Consulte o [guia completo de instalação](../../docs/instalacao.md). Faça
-backup do `SOUND-0.DAT` original antes de substituí-lo.
+Consulte o [guia completo de instalação](../../docs/instalacao.md). 
 
 ## Amostras de áudio
 
 As amostras demonstrativas desta versão ficam em
-[`samples/v7/`](../../samples/v7/). São arquivos MP3 para audição e não
-devem ser usados no jogo.
+[`samples/v7/`](../../samples/v7/). São arquivos MP3 para audição e não devem ser usados no jogo.
 
 ## Limitações conhecidas
 
@@ -46,7 +42,3 @@ devem ser usados no jogo.
 -   O ambiente de referência é Windows 10 + CorsixTH v0.70.1 Windows
     x64; outras configurações ainda precisam ser verificadas.
 
-## Aviso
-
-Theme Hospital pertence aos seus respectivos titulares. Este é um
-projeto independente e não oficial.
