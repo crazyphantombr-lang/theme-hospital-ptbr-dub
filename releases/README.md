@@ -1,18 +1,8 @@
 # Releases
 
-As versões públicas são distribuídas como arquivos `.DAT` compilados,
-com as dublagens incorporadas. Não há patch manual para aplicação pelo
-usuário.
+| Versão | Estado | Conteúdo |
+|---|---|---|
+| [Beta V8](beta-v8/README.md) | Versão ampliada experimental; aguardando teste geral no jogo | 142 dublagens, blocos com duração variável |
+| [Beta V7](beta-v7/README.md) | Versão publicada anteriormente; preservada | 45 clips em português brasileiro |
 
-  -------------------------------------------------------------------------------------------------
-  Versão                  Arquivo compilado                                 Conteúdo
-  ----------------------- ------------------------------------------------- -----------------------
-  [Beta V7](v7/README.md) [`SOUND-0_PTBR_V7.DAT`](v7/SOUND-0_PTBR_V7.DAT)   45 clips em português
-                                                                            brasileiro incorporados
-                                                                            ao pacote `SOUND-0.DAT`
-
-  -------------------------------------------------------------------------------------------------
-
-Cada versão mantém seu próprio arquivo DAT, notas, limitações e
-instruções. Versões anteriores devem permanecer disponíveis para
-preservar o histórico do projeto.
+Cada versão fica em sua própria pasta. Não sobrescreva releases anteriores. A Preview 1 não deve ser tratada como publicação oficial até a conclusão dos testes e autorização do responsável pelo projeto.

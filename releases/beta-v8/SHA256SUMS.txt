@@ -1,0 +1,3 @@
+7cef6ddce497acb555311090edf6cf9d830b66f53706b5a37a1ea27caac373c0  releases/beta-v8-preview-1/SOUND-0_PTBR_BETA_V8_PREVIEW_1.DAT
+3c468d8b9326c27ee22af20f3eb3c0eaf30e474f12f50b04a7203077ae0e9f70  releases/beta-v8-preview-1/manifesto-beta-v8-preview-1.csv
+1f9fd3456f5c36d82dd5d3189ab38ce5c65191f46581b295932d21d3be0fde5a  assets/banner-theme-hospital-ptbr.jpg
