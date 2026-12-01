@@ -1,11 +1,16 @@
 # Theme Hospital PT-BR — Beta V8 Preview 1
 
-**Nome de versão sugerido:** Beta V8 Preview 1 — Duração variável  
-**Estado:** pré-lançamento experimental; não publicado oficialmente.
+**Nome de versão sugerido:** Beta V8 — Duração variável  
+**Estado:** pré-lançamento experimental.
 
 ## Download
 
-[`SOUND-0_PTBR_BETA_V8_PREVIEW_1.DAT`](SOUND-0_PTBR_BETA_V8_PREVIEW_1.DAT)
+[`SOUND-0_PTBR_V8.DAT`](SOUND-0_PTBR_V8.DAT)
+-   **[Baixar SOUND-0_PTBR_V8.DAT](SOUND-0_PTBR_V8.DAT)**
+-   [Abrir o arquivo no
+    GitHub](https://github.com/crazyphantombr-lang/theme-hospital-ptbr-dub/blob/main/releases/beta-v8/SOUND-0_PTBR_V8.DAT)
+-   [Download
+    direto](https://raw.githubusercontent.com/crazyphantombr-lang/theme-hospital-ptbr-dub/main/releases/beta-v8/SOUND-0_PTBR_V8.DAT)
 
 ## O que esta versão testa
 
@@ -56,8 +61,4 @@ O arquivo `manifesto-beta-v8-preview-1.csv` registra, por clip, o WAV original, 
 5. Inicie o jogo e teste chamadas de salas, anúncios e falas de funcionários.
 6. Se houver falha, feche o jogo e restaure o backup.
 
-Não substitua a V7 preservada no repositório. Esta Preview 1 é um arquivo experimental separado.
 
-## Critério para promoção a release
-
-A Beta V8 só deverá ser promovida depois que o usuário testar a compilação geral no jogo e autorizar explicitamente a publicação. Não houve publicação no GitHub nesta preparação.

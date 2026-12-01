@@ -11,8 +11,7 @@ com 45 clips em português brasileiro incorporados.
 -   [Download
     direto](https://raw.githubusercontent.com/crazyphantombr-lang/theme-hospital-ptbr-dub/main/releases/v7/SOUND-0_PTBR_V7.DAT)
 
-Não é necessário aplicar patch. O arquivo DAT já contém as substituições
-de áudio da V7.
+O arquivo DAT já contém as substituições de áudio da V7.
 
 ## Conteúdo
 
